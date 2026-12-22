@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190" role="img" aria-labelledby="title desc">
+  <title id="title">Estatísticas de pull requests de Jefferson Wagner</title>
+  <desc id="desc">153 pull requests no total, 151 mesclados, 1 aberto e 153 em repositórios privados. Detalhes privados ocultos.</desc>
+  <rect x="1" y="1" width="558" height="188" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <text x="26" y="34" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">PULL REQUESTS</text>
+  <text x="26" y="91" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">153</text>
+  <text x="28" y="116" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13">contribuições no total</text>
+  <line x1="187" y1="52" x2="187" y2="133" stroke="#30363d"/>
+  <circle cx="219" cy="66" r="5" fill="#a371f7"/>
+  <text x="234" y="71" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">151 mesclados</text>
+  <circle cx="219" cy="94" r="5" fill="#3fb950"/>
+  <text x="234" y="99" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">1 aberto</text>
+  <circle cx="219" cy="122" r="5" fill="#8b949e"/>
+  <text x="234" y="127" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">153 em repositórios privados</text>
+  <line x1="25" y1="146" x2="535" y2="146" stroke="#21262d"/>
+  <text x="26" y="169" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12">Títulos e nomes de repositórios privados preservados</text>
+  <text x="534" y="169" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="end">github.com/whawany</text>
+</svg>
