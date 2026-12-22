@@ -1,4 +1,4 @@
-name: Atualizar estatísticas de PRs
+name: Atualizar estatísticas do GitHub
 
 on:
   workflow_dispatch:
@@ -21,27 +21,12 @@ jobs:
       - name: Baixar o repositório
         uses: actions/checkout@v4
 
-      - name: Verificar o segredo de leitura
-        id: access
-        shell: bash
-        env:
-          PR_ACTIVITY_TOKEN: ${{ secrets.PR_ACTIVITY_TOKEN }}
-        run: |
-          if [[ -n "$PR_ACTIVITY_TOKEN" ]]; then
-            echo "available=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "available=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Adicione PR_ACTIVITY_TOKEN para atualizar estatísticas de repositórios privados."
-          fi
-
       - name: Gerar cartão
-        if: steps.access.outputs.available == 'true'
         env:
           PR_ACTIVITY_TOKEN: ${{ secrets.PR_ACTIVITY_TOKEN }}
         run: python3 scripts/update_pr_stats.py
 
       - name: Salvar atualização
-        if: steps.access.outputs.available == 'true'
         shell: bash
         run: |
           if git diff --quiet -- assets/pr-stats.svg; then
@@ -50,5 +35,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/pr-stats.svg
-          git commit -m "chore: update pull request stats"
+          git commit -m "chore: update GitHub profile stats"
           git push
