@@ -121,9 +121,15 @@ Cloud e Infraestrutura
 - Arquitetura e qualidade de software.
 - Inteligência Artificial aplicada a desenvolvimento e operações.
 
-## 🚀 Perfil no GitHub
+## 📊 Pull Requests
 
-Meus repositórios registram estudos e projetos relacionados a **engenharia de software, DevOps, cloud, automação e observabilidade**. As contribuições, linguagens e atividades podem ser consultadas diretamente nas seções nativas do GitHub.
+<p align="center">
+  <a href="https://github.com/search?q=author%3Awhawany+is%3Apr&type=pullrequests">
+    <img src="assets/pr-stats.svg" alt="Estatísticas de pull requests: total, mesclados, abertos e privados. Clique para abrir a busca de PRs no GitHub." width="560">
+  </a>
+</p>
+
+<p align="center"><sub>Card atualizado diariamente pelo GitHub Actions. Os detalhes dos PRs privados ficam ocultos.</sub></p>
 
 ## 🤝 Contato
 
