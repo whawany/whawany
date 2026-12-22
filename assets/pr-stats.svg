@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="248" viewBox="0 0 680 248" role="img" aria-labelledby="title desc" data-pr-total="153" data-pr-merged="151" data-pr-open="1" data-pr-private="153">
   <title id="title">GitHub Stats de Jefferson Wagner</title>
-  <desc id="desc">153 pull requests no total, 151 mesclados, 1 aberto, 153 privados. 5 repositórios públicos, 0 estrelas, 5 seguidores. Linguagem principal: Python.</desc>
+  <desc id="desc">153 pull requests no total, 151 mesclados, 1 abertos, 153 privados. 5 repositórios públicos, 0 estrelas, 5 seguidores. Linguagem principal: Python.</desc>
   <rect x="1" y="1" width="678" height="246" rx="14" fill="#0d1117" stroke="#30363d"/>
   <text x="28" y="34" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">GITHUB STATS</text>
   <text x="28" y="91" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">153</text>
@@ -9,7 +9,7 @@
   <circle cx="226" cy="64" r="5" fill="#a371f7"/>
   <text x="242" y="69" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">151 mesclados</text>
   <circle cx="226" cy="93" r="5" fill="#3fb950"/>
-  <text x="242" y="98" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">1 aberto</text>
+  <text x="242" y="98" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">1 abertos</text>
   <circle cx="226" cy="122" r="5" fill="#8b949e"/>
   <text x="242" y="127" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">153 privados · detalhes ocultos</text>
   <line x1="26" y1="148" x2="654" y2="148" stroke="#30363d"/>
