@@ -129,7 +129,7 @@ Cloud e Infraestrutura
   </a>
 </p>
 
-<p align="center"><sub>Card atualizado diariamente pelo GitHub Actions. Os detalhes dos PRs privados ficam ocultos.</sub></p>
+<p align="center"><sub>Card interativo. Títulos e nomes dos repositórios privados ficam ocultos.</sub></p>
 
 ## 🤝 Contato
 
