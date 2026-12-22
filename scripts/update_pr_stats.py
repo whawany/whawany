@@ -5,11 +5,9 @@ from __future__ import annotations
 
 import json
 import os
-import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from collections import Counter
 from pathlib import Path
 
 API = "https://api.github.com"
@@ -34,7 +32,6 @@ def get_json(url: str) -> dict:
         with urllib.request.urlopen(request, timeout=30) as response:
             return json.load(response)
     except urllib.error.HTTPError as error:
-        message = error.read().decode("utf-8", errors="replace")
         raise RuntimeError(
             f"GitHub API retornou HTTP {error.code}. Confira o acesso de leitura "
             "aos repositórios e as permissões do segredo PR_ACTIVITY_TOKEN."
