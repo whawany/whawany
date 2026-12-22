@@ -125,11 +125,11 @@ Cloud e Infraestrutura
 
 <p align="center">
   <a href="https://github.com/search?q=author%3Awhawany+is%3Apr&type=pullrequests">
-    <img src="assets/pr-stats.svg" alt="GitHub Stats com pull requests, repositórios públicos, estrelas, seguidores e linguagem principal. PRs privados aparecem sem identificação." width="680">
+    <img src="assets/pr-stats.svg" alt="GitHub Stats com pull requests, repositórios, estrelas, seguidores e linguagem principal. Dados privados aparecem somente agregados." width="680">
   </a>
 </p>
 
-<p align="center"><sub>Atualizado diariamente. Linguagens e métricas de repositórios consideram projetos públicos; PRs privados aparecem só como totais.</sub></p>
+<p align="center"><sub>PRs e repositórios privados entram somente em métricas agregadas; títulos e nomes ficam ocultos.</sub></p>
 
 ## 🤝 Contato
 
